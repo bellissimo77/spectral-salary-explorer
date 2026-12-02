@@ -1,0 +1,33 @@
+server {
+    listen 80;
+    listen [::]:80;
+    server_name spectral.147.45.75.239.sslip.io spectral-admin.147.45.75.239.sslip.io;
+    location ^~ /.well-known/acme-challenge/ { root /var/www/spectral-acme; }
+    location / { return 301 https://$host$request_uri; }
+}
+
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name spectral.147.45.75.239.sslip.io;
+    ssl_certificate /etc/letsencrypt/live/spectral-salary/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/spectral-salary/privkey.pem;
+    set $spectral_read_only 1;
+    location / {
+        limit_except GET { deny all; }
+        include /etc/nginx/snippets/spectral-proxy.conf;
+    }
+}
+
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name spectral-admin.147.45.75.239.sslip.io;
+    ssl_certificate /etc/letsencrypt/live/spectral-salary/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/spectral-salary/privkey.pem;
+    auth_basic "Spectral analyst";
+    auth_basic_user_file /etc/nginx/spectral-analysts.htpasswd;
+    client_max_body_size 12m;
+    set $spectral_read_only 0;
+    location / { include /etc/nginx/snippets/spectral-proxy.conf; }
+}

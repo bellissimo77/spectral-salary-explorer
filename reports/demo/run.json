@@ -1,0 +1,333 @@
+{
+  "synthetic": true,
+  "missed_deadline": "2027-01-01T09:00:00+03:00",
+  "actual": "2027-01-03T10:12:00+03:00",
+  "december": [
+    {
+      "source": "Учебный · primary",
+      "key": "primary",
+      "ok": true,
+      "status": "no_new",
+      "detail": "",
+      "retryable": false,
+      "next_attempt": "2026-12-30T05:30:00.000000+00:00",
+      "viewed": 5,
+      "relevant": 5,
+      "priced": 5,
+      "unique_matched": 5,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 5
+    }
+  ],
+  "worker": {
+    "status": "checked",
+    "observed_at": "2027-01-03T10:12:00+03:00",
+    "daily": {
+      "period": "2027-01-03",
+      "status": "retry",
+      "attempts": 1,
+      "next_attempt": "2027-01-03T12:12:00+03:00",
+      "result": [
+        {
+          "source": "Учебный · primary",
+          "key": "primary",
+          "ok": true,
+          "status": "changes",
+          "detail": "",
+          "retryable": false,
+          "next_attempt": "2027-01-04T05:30:00.000000+00:00",
+          "viewed": 3,
+          "relevant": 3,
+          "priced": 2,
+          "unique_matched": 3,
+          "new_unique": 2,
+          "new_priced": 1,
+          "disclosed": 0,
+          "eligible_new": 0,
+          "changed": 1,
+          "accepted": 3
+        },
+        {
+          "source": "Учебный · mirror",
+          "key": "mirror",
+          "ok": true,
+          "status": "no_new",
+          "detail": "",
+          "retryable": false,
+          "next_attempt": "2027-01-04T05:30:00.000000+00:00",
+          "viewed": 1,
+          "relevant": 1,
+          "priced": 1,
+          "unique_matched": 1,
+          "new_unique": 0,
+          "new_priced": 0,
+          "disclosed": 0,
+          "eligible_new": 0,
+          "changed": 0,
+          "accepted": 1
+        },
+        {
+          "source": "Учебный · unavailable",
+          "key": "unavailable",
+          "ok": false,
+          "status": "unavailable",
+          "detail": "<urlopen error Учебный отказ соединения>",
+          "retryable": true,
+          "next_attempt": "2027-01-03T09:12:00.000000+00:00",
+          "viewed": 0,
+          "relevant": 0,
+          "priced": 0,
+          "unique_matched": 0,
+          "new_unique": 0,
+          "new_priced": 0,
+          "disclosed": 0,
+          "eligible_new": 0,
+          "changed": 0,
+          "accepted": 0
+        },
+        {
+          "source": "Учебный · rates",
+          "key": "rates",
+          "ok": true,
+          "status": "no_new",
+          "detail": "",
+          "retryable": false,
+          "next_attempt": "2027-01-04T05:30:00.000000+00:00",
+          "viewed": 0,
+          "relevant": 0,
+          "priced": 0,
+          "unique_matched": 0,
+          "new_unique": 0,
+          "new_priced": 0,
+          "disclosed": 0,
+          "eligible_new": 0,
+          "changed": 0,
+          "accepted": 0
+        }
+      ]
+    },
+    "monthly": {
+      "period": "2027-01",
+      "status": "done",
+      "attempts": 1,
+      "next_attempt": null,
+      "result": {
+        "status": "prepared",
+        "month": "2027-01",
+        "draft": 1,
+        "staged": 7,
+        "actual_cutoff": "2027-01-03T07:12:00.000000+00:00",
+        "cards": 7
+      }
+    }
+  },
+  "repeat": {
+    "status": "checked",
+    "observed_at": "2027-01-03T10:12:00+03:00",
+    "daily": {
+      "status": "retry",
+      "period": "2027-01-03",
+      "next_attempt": "2027-01-03T12:12:00+03:00"
+    },
+    "monthly": {
+      "status": "done",
+      "period": "2027-01"
+    }
+  },
+  "draft": {
+    "n": 4,
+    "pending": 3,
+    "entries": [
+      {
+        "id": "ch-rockstar-trading",
+        "state": "ready"
+      },
+      {
+        "id": "demo-ambiguous",
+        "state": "review"
+      },
+      {
+        "id": "demo-hft-jan",
+        "state": "review"
+      },
+      {
+        "id": "ru-getmatch-33614",
+        "state": "ready"
+      },
+      {
+        "id": "uk-huxley-exchange",
+        "state": "ready"
+      },
+      {
+        "id": "uk-miller-market-data",
+        "state": "review"
+      },
+      {
+        "id": "uk-oliver-hedge",
+        "state": "ready"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "action": "approve",
+      "reason": "Сверены две версии первичного учебного объявления. Совпадает номер заявки в копии.",
+      "entry": 6
+    },
+    {
+      "action": "approve",
+      "reason": "По ответу работодателя в учебном сценарии обе границы — годовой оклад до налогов.",
+      "entry": 3
+    },
+    {
+      "action": "exclude",
+      "reason": "Не удалось подтвердить независимый найм у анонимного рекрутера.",
+      "entry": 2
+    },
+    {
+      "action": "publish",
+      "reason": "Учебный январь. Учтена актуальная часть декабрьского журнала. Один канал недоступен, остальные проверены.",
+      "entry": null
+    }
+  ],
+  "published": {
+    "id": 3,
+    "n": 6,
+    "markets": {
+      "CH": 1,
+      "RU": 1,
+      "UK": 4
+    },
+    "delta": {
+      "assessment": "Оснований менять правило единой вилки не появилось. Сопоставимые оклады на руки укладываются в потолок. Переменную часть проверяйте отдельно.",
+      "deactivated": [],
+      "disclosed": [],
+      "factors": {
+        "CH": {
+          "composition": [
+            0.0,
+            0.0
+          ],
+          "fx": [
+            0.0,
+            0.0
+          ],
+          "new": [
+            0.0,
+            0.0
+          ],
+          "salary": [
+            0.0,
+            0.0
+          ]
+        },
+        "RU": {
+          "composition": [
+            0.0,
+            0.0
+          ],
+          "fx": [
+            0.0,
+            0.0
+          ],
+          "new": [
+            0.0,
+            0.0
+          ],
+          "salary": [
+            0.0,
+            0.0
+          ]
+        },
+        "UK": {
+          "composition": [
+            0.0,
+            0.0
+          ],
+          "fx": [
+            3727.5462187322264,
+            4473.055462478689
+          ],
+          "new": [
+            13354.506296042702,
+            30047.63916609611
+          ],
+          "salary": [
+            0.0,
+            33386.265740106726
+          ]
+        }
+      },
+      "kind": "month",
+      "markets": {
+        "CH": {
+          "composition": [
+            0.0,
+            0.0
+          ],
+          "fx": [
+            0.0,
+            0.0
+          ],
+          "new": [
+            0.0,
+            0.0
+          ]
+        },
+        "RU": {
+          "composition": [
+            0.0,
+            0.0
+          ],
+          "fx": [
+            0.0,
+            0.0
+          ],
+          "new": [
+            0.0,
+            0.0
+          ]
+        },
+        "UK": {
+          "composition": [
+            0.0,
+            33386.265740106726
+          ],
+          "fx": [
+            3727.5462187322264,
+            4473.055462478689
+          ],
+          "new": [
+            13354.506296042702,
+            30047.63916609611
+          ]
+        }
+      },
+      "new": [
+        "demo-hft-jan"
+      ],
+      "new_priced": [
+        "demo-hft-jan"
+      ],
+      "offer_changed": false,
+      "previous": 2,
+      "previous_month": "2026-12",
+      "rechecked": [
+        "ch-rockstar-trading",
+        "ru-getmatch-33614",
+        "uk-huxley-exchange",
+        "uk-oliver-hedge"
+      ],
+      "salary_changed": [
+        "uk-miller-market-data"
+      ],
+      "updated": [
+        "uk-miller-market-data"
+      ]
+    }
+  }
+}

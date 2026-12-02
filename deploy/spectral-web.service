@@ -1,0 +1,19 @@
+[Unit]
+Description=Spectral salary research web service
+After=network.target
+
+[Service]
+User=spectral-svc
+Group=spectral-svc
+WorkingDirectory=/opt/spectral-salary/current
+Environment=SPECTRAL_DB=/var/lib/spectral/spectral.sqlite
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/spectral-salary/venv/bin/python server.py serve --host 127.0.0.1 --port 18765
+Restart=on-failure
+RestartSec=3
+UMask=0027
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

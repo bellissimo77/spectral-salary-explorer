@@ -1,0 +1,1477 @@
+{
+  "at": "2026-12-01T21:04:06.602704+03:00",
+  "stage": "repeat",
+  "snapshot_sha256": "cfa570c09f6786b59e7b73f8a61cfd462e97270fe1c13b36975cefd28c996822",
+  "sources": [
+    {
+      "source": "SwissDevJobs RSS",
+      "key": "swiss-rss",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Сумма RSS сверяется с видимой шапкой. Для JS-карточек повторно используется сверка при совпадении контрольной суммы полей первоисточника.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 200,
+      "relevant": 4,
+      "priced": 4,
+      "unique_matched": 4,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 4
+    },
+    {
+      "source": "DRW · Greenhouse",
+      "key": "drw",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Лондон, Senior C++ в заголовке. В поле зарплаты учитывается только подтверждённая сумма.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 147,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "getmatch · Россия",
+      "key": "ru-getmatch",
+      "ok": true,
+      "status": "no_new",
+      "detail": "В карте 32694 ссылок. Проверены 18 карточек, включая свежие C++ и HFT. Скрытые ориентиры площадки пропущены.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 18,
+      "relevant": 6,
+      "priced": 5,
+      "unique_matched": 5,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 6
+    },
+    {
+      "source": "Fast Forward · карьера",
+      "key": "ru-fastforward",
+      "ok": true,
+      "status": "no_new",
+      "detail": "На сайте работодателя 4 объявлений. Проверены условия в Senior C++.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 4,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Mathrix · Recruitee",
+      "key": "mathrix-recruitee",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Доска Mathrix. У отобранных швейцарских вакансий сверена первичная страница с JobPosting.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 9,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Legacy Shift · Цуг",
+      "key": "legacy-shift",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Именованные вакансии на странице компании. В отборе — местные роли C++ в торговой инфраструктуре.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 4,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Wintermute · Lever",
+      "key": "wintermute-lever",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Официальный Lever Wintermute. Выбраны только C++ и торговые задачи в Лондоне.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 20,
+      "relevant": 3,
+      "priced": 0,
+      "unique_matched": 3,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 3
+    },
+    {
+      "source": "Oxford Knight · Лондон",
+      "key": "oxford-knight",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Лондон, C++ с торговыми задачами. Открыто и сверено первичных карточек с явной суммой base или TC: 6.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 200,
+      "relevant": 6,
+      "priced": 6,
+      "unique_matched": 6,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 6
+    },
+    {
+      "source": "Ocean Red · JobPosting",
+      "key": "ocean-red",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Первичные роли C++ и low latency. Проверены JobPosting, видимая сумма, локация и срок.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 12,
+      "relevant": 1,
+      "priced": 1,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Crypto.com · Lever, Лондон",
+      "key": "crypto-london",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Лондонский раздел Lever. Стабильная ссылка на оригинал связывает анонс в Telegram с работодателем.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 11,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Jobs Crypto EU · Telegram",
+      "key": "jobs-crypto-eu",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичный поиск C++ в Jobs Crypto EU. Сохранены пост, время, цитата и ссылка отклика. Для найма в Лондоне просмотрены публикации за год.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 20,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Durlston Partners · Лондон",
+      "key": "durlston-niche",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Проверен каталог рекрутера. Для локальных C++ ролей сверены название, город, деньги и задачи на оригинале.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 120,
+      "relevant": 5,
+      "priced": 5,
+      "unique_matched": 5,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 5
+    },
+    {
+      "source": "DV Trading · Лондон",
+      "key": "dv-trading",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Официальная ATS работодателя. Отобраны лондонские роли по задачам C++ и торговой инфраструктуры.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 69,
+      "relevant": 2,
+      "priced": 0,
+      "unique_matched": 2,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 2
+    },
+    {
+      "source": "G-20 Group · Workable",
+      "key": "g20-workable",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Записи каталога Workable по локациям. Повторы одной вакансии в других офисах объединены по shortcode.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 38,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Jobgether · Швейцария",
+      "key": "jobgether-ch",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Первые 100 записей IT с регионом Switzerland. Место работы и деньги проверяются по тексту конкретной вакансии.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 50,
+      "relevant": 1,
+      "priced": 1,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "SwissDevJobs · Telegram",
+      "key": "swiss-tg",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Два публичных экрана канала: последние посты и поиск trading. Повторы одного адреса вакансии связаны с датированными постами.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 40,
+      "relevant": 3,
+      "priced": 3,
+      "unique_matched": 3,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 3
+    },
+    {
+      "source": "Silver Mont · карьера",
+      "key": "ru-silvermont",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Прочитаны карточки из публичного каталога вакансий Silver Mont.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 2,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Lucky Hunter · Telegram и вакансии",
+      "key": "ru-luckyhunter",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Прочитано 20 постов Telegram, проверено 3 карточек действующей доски itluckyhunter.com.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 20,
+      "relevant": 2,
+      "priced": 0,
+      "unique_matched": 2,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 2
+    },
+    {
+      "source": "Hidden Gurus · Telegram",
+      "key": "ru-tg-hiddengurus",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная выдача канала по HFT. В отборе C++ и задачи торговых систем, публикации не старше года.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 7,
+      "relevant": 3,
+      "priced": 2,
+      "unique_matched": 3,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 3
+    },
+    {
+      "source": "Jobs in GameDev & IT · Telegram",
+      "key": "ru-tg-gamedev_and_tech_vacancy",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная выдача канала по HFT. В отборе C++ и задачи торговых систем, публикации не старше года.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 1,
+      "relevant": 1,
+      "priced": 1,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Phystech.Career · Telegram",
+      "key": "ru-tg-phystechcareerchannel",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная выдача канала по HFT. В отборе C++ и задачи торговых систем, публикации не старше года.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 20,
+      "relevant": 1,
+      "priced": 1,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Quant Capital · C++ / trading",
+      "key": "quant-capital-cpp",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Каталог рекрутера, открыто 14 верхних подходящих оригиналов. Дата и активность долговечных карточек требуют отдельного свидетельства.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 1567,
+      "relevant": 11,
+      "priced": 9,
+      "unique_matched": 10,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 11
+    },
+    {
+      "source": "Jump Trading · Лондон",
+      "key": "jumptrading-london",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная доска работодателя. Отмечены лондонские роли C++, execution и market data. Пакет США не переносится к роли в Лондоне.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 82,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Squarepoint Capital · Лондон",
+      "key": "squarepointcapital-london",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная доска работодателя. Отмечены лондонские роли C++, execution и market data. Пакет США не переносится к роли в Лондоне.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 88,
+      "relevant": 2,
+      "priced": 0,
+      "unique_matched": 2,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 2
+    },
+    {
+      "source": "Optiver · Лондон",
+      "key": "optiverus-london",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная доска работодателя. Отмечены лондонские роли C++, execution и market data. Пакет США не переносится к роли в Лондоне.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 150,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "SwissDevJobs · полный каталог",
+      "key": "swiss-xml-tasks",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Полный XML SwissDevJobs: поиск по обязанностям, включая роли без C++ в заголовке. Оклад берётся из подтверждённой первичной вакансии.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 207,
+      "relevant": 2,
+      "priced": 2,
+      "unique_matched": 2,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 2
+    },
+    {
+      "source": "Digital Wave Finance · Цуг",
+      "key": "dwf-workable",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Небольшой маркетмейкер в Цуге. Для выбранных ролей сверены отдельная карточка работодателя и активный статус в Workable.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 6,
+      "relevant": 2,
+      "priced": 0,
+      "unique_matched": 2,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 2
+    },
+    {
+      "source": "SelfMadeQuant · Женева и Цуг",
+      "key": "selfmade-swiss",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Уникальные карточки двух городов на нишевой quant-доске. Для инженерных ролей проверены ссылки Original posting на поддерживаемую публичную ATS.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 17,
+      "relevant": 0,
+      "priced": 0,
+      "unique_matched": 0,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 0
+    },
+    {
+      "source": "IMC · Швейцария",
+      "key": "swiss-gh-imc",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Первичная доска Greenhouse; страна, обязанности, язык и уровень проверены для каждой выбранной вакансии.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 147,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Qube Research & Technologies · Швейцария",
+      "key": "swiss-gh-quberesearchandtechnologies",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Первичная доска Greenhouse; страна, обязанности, язык и уровень проверены для каждой выбранной вакансии.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 208,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Vitol · SmartRecruiters",
+      "key": "swiss-smart-vitol",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Официальный каталог и исходные карточки. В выборку отбора попадают только позиции в Швейцарии.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 30,
+      "relevant": 0,
+      "priced": 0,
+      "unique_matched": 0,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 0
+    },
+    {
+      "source": "Swissquote · SmartRecruiters",
+      "key": "swiss-smart-swissquote",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Официальный каталог и исходные карточки. В выборку отбора попадают только позиции в Швейцарии.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 36,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "RNG & Associates · вакансии",
+      "key": "ru-careers-rng",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Каталог работодателя или рекрутера. Проверены отдельные страницы подходящих вакансий.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 12,
+      "relevant": 1,
+      "priced": 1,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Àlber Blanc · вакансии",
+      "key": "ru-careers-alber",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Каталог работодателя или рекрутера. Проверены отдельные страницы подходящих вакансий.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 14,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Pinely · вакансии",
+      "key": "ru-careers-pinely",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Каталог работодателя или рекрутера. Проверены отдельные страницы подходящих вакансий.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 8,
+      "relevant": 1,
+      "priced": 0,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "ProCxxJobs · Telegram",
+      "key": "ru-community-procxxjobs",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная выдача HFT, период 365 дней. Учтены задачи C++ и торговой инфраструктуры.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 15,
+      "relevant": 5,
+      "priced": 0,
+      "unique_matched": 3,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 5
+    },
+    {
+      "source": "C++ Вакансии · Telegram",
+      "key": "ru-community-cppdevjob",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная выдача HFT, период 365 дней. Учтены задачи C++ и торговой инфраструктуры.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 20,
+      "relevant": 4,
+      "priced": 2,
+      "unique_matched": 4,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 4
+    },
+    {
+      "source": "Hiring CT · Telegram",
+      "key": "ru-community-hiring_ct",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная выдача HFT, период 365 дней. Учтены задачи C++ и торговой инфраструктуры.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 20,
+      "relevant": 1,
+      "priced": 1,
+      "unique_matched": 1,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 1
+    },
+    {
+      "source": "Quant Side of the Moon · Telegram",
+      "key": "ru-community-quantside",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Публичная выдача HFT, период 365 дней. Учтены задачи C++ и торговой инфраструктуры.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 19,
+      "relevant": 2,
+      "priced": 2,
+      "unique_matched": 2,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 2
+    },
+    {
+      "source": "hh.ru · торговые системы",
+      "key": "ru-hh-public",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Четыре публичных RSS-запроса. Кандидаты по C++ проверены по прямым страницам работодателей.",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 44,
+      "relevant": 3,
+      "priced": 1,
+      "unique_matched": 3,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 3
+    },
+    {
+      "source": "Банк России",
+      "key": "cbr",
+      "ok": true,
+      "status": "no_new",
+      "detail": "Официальные курсы на 2026-12-01",
+      "retryable": false,
+      "next_attempt": "2026-12-02T05:30:00.000000+00:00",
+      "viewed": 0,
+      "relevant": 0,
+      "priced": 0,
+      "unique_matched": 0,
+      "new_unique": 0,
+      "new_priced": 0,
+      "disclosed": 0,
+      "eligible_new": 0,
+      "changed": 0,
+      "accepted": 0
+    }
+  ],
+  "checks": [
+    {
+      "card": "uk-miller-market-data",
+      "market": "UK",
+      "previous": true,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "uk-huxley-exchange",
+      "market": "UK",
+      "previous": true,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "uk-oliver-hedge",
+      "market": "UK",
+      "previous": true,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "uk-anson-execution",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "uk-ocean-risk",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "uk-quant-crypto",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "uk-durlston-hft",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "uk-ocean-futures",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "uk-oxford-hft-tc",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "uk-flow-core",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ch-rockstar-trading",
+      "market": "CH",
+      "previous": true,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "ch-compass-zug",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "ch-mathrix-zug",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ch-g20-zurich",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ch-cudos-industrial",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ch-threema-webrtc",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ch-np-geneva",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "ch-mr-crypto",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "ru-getmatch-33614",
+      "market": "RU",
+      "previous": true,
+      "outcome": "closed"
+    },
+    {
+      "card": "ru-hcareers-khramtsova",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "ru-hh-139326350",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-intella-36244",
+      "market": "RU",
+      "previous": false,
+      "outcome": "closed"
+    },
+    {
+      "card": "ru-advantage-138176775",
+      "market": "RU",
+      "previous": false,
+      "outcome": "closed"
+    },
+    {
+      "card": "ru-searchinform-134542797",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-kadaitek-139372505",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-nazarov-hcareers",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "ru-dobyte-71147159",
+      "market": "RU",
+      "previous": false,
+      "outcome": "closed"
+    },
+    {
+      "card": "ru-fastforward-30552",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-spectral-26110",
+      "market": "RU",
+      "previous": false,
+      "outcome": "closed"
+    },
+    {
+      "card": "drw-7976003",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "feed-807bc860f1ec4a98",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "feed-ec6db14907410b35",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "legacy-shift-detail-cpp",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "lever-wintermute-4cab7a75-4304-4590-90c5-6755dbd97d36",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "lever-wintermute-89c2714e-7748-42ab-a03c-36fc821f7362",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "lever-wintermute-8c31337e-9989-4cf2-9cab-e876cbc96f10",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ocean-red-role-025",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "oxford-knight-8406",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "oxford-knight-8445",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "oxford-knight-8478",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "oxford-knight-8486",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "oxford-knight-8496",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-fastforward-cpp-developer",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-getmatch-36164",
+      "market": "RU",
+      "previous": false,
+      "outcome": "closed"
+    },
+    {
+      "card": "ru-getmatch-37324",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-getmatch-37383",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "crypto-lever-6e73f32b-5892-441f-88d6-8748ad0aeb4d",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "durlston-2349",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "durlston-2842",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "durlston-3139",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "durlston-3187",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "durlston-3189",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "dv-trading-4695141005",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "dv-trading-4744284005",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "jobgether-ch-758601df-b086-477d-9622-307e22410214",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "luckyhunter-57l5of4pd1-c-developer-hft",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "luckyhunter-n3cootfv03-lead-hft-engineer",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "silvermont-developer",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "swiss-tg-2u2dzhyx",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "swiss-tg-j8rvf3j5",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "tg-gamedev_and_tech_vacancy-2460",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "tg-hiddengurus-2393",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "tg-phystechcareerchannel-1926",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "westren-senior-cpp-developer",
+      "market": "UK",
+      "previous": true,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "westren-cpp-trading-platform-developer",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "westren-cpp-quant-developer-options",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "westren-trading-systems-engineer",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "jumptrading-8242766",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "squarepointcapital-6715949",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "squarepointcapital-609831",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "optiverus-8937609002",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "dwf-ADA2324615",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "dwf-02B89C11AD",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "swissdevjobs-6af1ec54c029d4021b1955d4",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "quant-capital-uk-2139",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-2038",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-1721",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-1683",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-1605",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-887",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-847",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-1418",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "quant-capital-uk-1417",
+      "market": "UK",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "gh-quberesearchandtechnologies-8773084002",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "smart-swissquote-744000158518816",
+      "market": "CH",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "pinely-c-developer-f4f773",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "rng-cpp-developer-fintech",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unchanged"
+    },
+    {
+      "card": "alber-c-developer-497",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "tg-cppdevjob-2291",
+      "market": "RU",
+      "previous": false,
+      "outcome": "closed"
+    },
+    {
+      "card": "tg-cppdevjob-2336",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "tg-cppdevjob-2397",
+      "market": "RU",
+      "previous": false,
+      "outcome": "closed"
+    },
+    {
+      "card": "tg-cppdevjob-2553",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "tg-quantside-166",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "tg-quantside-182",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "tg-procxxjobs-828",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "tg-procxxjobs-839",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unavailable"
+    },
+    {
+      "card": "ru-hh-139564152",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    },
+    {
+      "card": "ru-hh-139812257",
+      "market": "RU",
+      "previous": false,
+      "outcome": "unconfirmed"
+    }
+  ],
+  "canonical_feed_cards": 75,
+  "coverage": {
+    "discovery_at": "2026-12-01T18:04:06.602704+00:00",
+    "cutoff": "2026-12-01T18:04:06.602704+00:00",
+    "policy": "direct-v1",
+    "markets": {
+      "UK": {
+        "exclusions": [],
+        "configured": 12,
+        "responded": 12,
+        "new": 0,
+        "priced": 0,
+        "previous": [
+          {
+            "id": "uk-miller-market-data",
+            "company": "Miller Maxwell",
+            "outcome": "unchanged",
+            "reason": "Совпали номер заявки, локация, действующая форма и опубликованный годовой оклад.",
+            "attempted": "2026-12-01T18:04:06.602704+00:00"
+          },
+          {
+            "id": "uk-huxley-exchange",
+            "company": "Huxley",
+            "outcome": "unavailable",
+            "reason": "Первоисточник вернул HTTP 403",
+            "attempted": "2026-12-01T18:04:06.602704+00:00"
+          },
+          {
+            "id": "uk-oliver-hedge",
+            "company": "Oliver Bernard",
+            "outcome": "unchanged",
+            "reason": "Проверены кнопка отклика, локация и годовой baseSalary. Видимые границы совпадают с JobPosting.",
+            "attempted": "2026-12-01T18:04:06.602704+00:00"
+          },
+          {
+            "id": "westren-senior-cpp-developer",
+            "company": "Westren Capital",
+            "outcome": "unchanged",
+            "reason": "Проверены кнопка отклика, локация и годовой baseSalary. Видимые границы совпадают с JobPosting.",
+            "attempted": "2026-12-01T18:04:06.602704+00:00"
+          }
+        ],
+        "outcomes": {
+          "unchanged": 3,
+          "unavailable": 1
+        },
+        "included": 3,
+        "fresh": 3
+      },
+      "CH": {
+        "exclusions": [],
+        "configured": 13,
+        "responded": 13,
+        "new": 0,
+        "priced": 0,
+        "previous": [
+          {
+            "id": "ch-rockstar-trading",
+            "company": "Rockstar Recruiting AG",
+            "outcome": "unchanged",
+            "reason": "ID вакансии, роль и город совпадают; площадка принимает отклики. Обе границы в описании страницы совпали с исходными полями годового gross.",
+            "attempted": "2026-12-01T18:04:06.602704+00:00"
+          }
+        ],
+        "outcomes": {
+          "unchanged": 1
+        },
+        "included": 1,
+        "fresh": 1
+      },
+      "RU": {
+        "exclusions": [
+          {
+            "id": "ru-getmatch-33614",
+            "company": "getmatch agency",
+            "outcome": "closed",
+            "reason": "Getmatch пометил вакансию как архивную и указал, что компания больше не ищет сотрудника.",
+            "attempted": "2026-12-01T18:04:06.602704+00:00"
+          }
+        ],
+        "configured": 15,
+        "responded": 15,
+        "new": 0,
+        "priced": 0,
+        "previous": [
+          {
+            "id": "ru-getmatch-33614",
+            "company": "getmatch agency",
+            "outcome": "closed",
+            "reason": "Getmatch пометил вакансию как архивную и указал, что компания больше не ищет сотрудника.",
+            "attempted": "2026-12-01T18:04:06.602704+00:00"
+          }
+        ],
+        "outcomes": {
+          "closed": 1
+        },
+        "included": 0,
+        "fresh": 0
+      }
+    }
+  }
+}

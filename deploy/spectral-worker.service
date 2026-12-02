@@ -1,0 +1,17 @@
+[Unit]
+Description=Check the Spectral collection and monthly report schedule
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=spectral-svc
+Group=spectral-svc
+WorkingDirectory=/opt/spectral-salary/current
+Environment=SPECTRAL_DB=/var/lib/spectral/spectral.sqlite
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/spectral-salary/venv/bin/python server.py worker
+Nice=8
+UMask=0027
+PrivateTmp=true
+ProtectSystem=full

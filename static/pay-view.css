@@ -1,0 +1,157 @@
+/* Report reading and comparison */
+:root {--content:1120px}
+.masthead {min-height:64px}
+main {padding-top:32px}
+.heading {align-items:center;margin-bottom:19px}
+.download-menu {position:relative;flex:none}
+.download-menu>summary {list-style:none;font-size:14px;min-height:40px}
+.download-menu summary::-webkit-details-marker {display:none}
+.download-menu[open]>summary {border-color:var(--dark)}
+.download-menu>div {position:absolute;z-index:3;right:0;top:calc(100% + 5px);min-width:220px;border:1px solid var(--line);border-radius:6px;padding:4px;background:white}
+.download-menu a {display:block;padding:9px 12px;color:var(--dark);text-decoration:none;font-weight:500;border-radius:4px}
+.download-menu a:hover,.download-menu a:focus-visible {background:var(--pale)}
+.download-menu a span {display:block;font-weight:400;font-size:13px;color:var(--sub)}
+.paybar {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;font-size:14px}
+.pay-tools,.pay-selects {display:flex;align-items:center}
+.pay-tools {gap:12px}
+.pay-tools-label,.fx-date,.fx-date a {color:var(--muted)}
+.fx-date a {text-decoration-color:#c4cbd2}
+.pay-selects {border:1px solid #cbd2da;border-radius:6px;background:white}
+.pay-selects select {border:0;border-radius:0;background-color:transparent;min-height:36px;font-size:14px;font-weight:500;padding:5px 7px;color:var(--dark);cursor:pointer}
+.pay-selects select+select {border-left:1px solid var(--line)}
+.pay-selects select:first-child {border-radius:5px 0 0 5px}
+.pay-selects select:last-child {border-radius:0 5px 5px 0}
+.swiss-setting {width:100%;font-size:14px}
+.deferred-swiss:not([open]) {display:none}
+.changes-links {display:flex;flex-wrap:wrap;gap:8px 20px}
+.swiss-setting>summary,.card-format>summary {display:list-item;color:var(--dark);width:fit-content}
+.swiss-form {display:flex;flex-wrap:wrap;align-items:end;gap:9px 12px;margin:12px 0;max-width:620px}
+.swiss-form label {display:grid;gap:5px;font-weight:500}
+.swiss-form input {border:1px solid #bbc5d0;background:white;min-height:42px;padding:8px 12px;border-radius:6px;font-weight:400}
+.swiss-form p {margin:0;width:100%;font-size:14px;color:var(--muted)}
+.form-error:not(:empty) {color:#85382f}
+.form-error:empty {display:none}
+.hr-offer {display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:15px 5%;padding:25px 0 26px;margin:15px 0 24px;border-block:1px solid var(--line)}
+.offer-caption {font-size:15px;color:var(--sub);margin:0 0 3px}
+.offer-number {display:block;font-size:clamp(32px,3.8vw,48px);font-weight:600;line-height:1.15;color:var(--dark);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.offer-context {font-size:15px;color:var(--sub);margin:6px 0 0}
+.package-number {display:block;font-size:clamp(26px,3vw,38px);font-weight:600;line-height:1.26;color:var(--dark);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.bonus-source {color:var(--sub);font-size:13px;margin:5px 0 0}
+.market-foot {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;margin:12px 0 24px;font-size:13px}
+.plot-key {display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--sub)}
+.plot-key span {display:inline-flex;align-items:center;gap:6px}
+.plot-key span::before {content:"";width:20px;height:2px;background:#a0aab6}
+.plot-key span:last-child::before {height:5px;background:var(--dark);border-radius:1px}
+.band-plot {width:100%;height:16px;position:relative;isolation:isolate}
+.band-plot::before {content:"";position:absolute;inset:50% 0 auto;border-top:1px solid var(--line)}
+.band-plot i {position:absolute;top:50%;transform:translateY(-50%);min-width:3px;max-width:100%;border-radius:2px}
+.observed-band {height:3px;background:#a0aab6}
+.band-plot .band-point {min-width:7px;border-radius:50%;transform:translate(-50%,-50%)}
+.median-band {height:7px;background:var(--dark)}
+.median-band.only-minimum::after,.median-band.only-maximum::after {position:absolute;content:"";top:1px;width:5px;height:5px;border-top:1.5px solid var(--dark);border-right:1.5px solid var(--dark)}
+.median-band.only-minimum::after {left:3px;transform:rotate(45deg)}
+.median-band.only-maximum::after {right:3px;transform:rotate(-135deg)}
+.market-heading {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 20px;margin-bottom:8px}
+.market-heading h2 {margin:0}
+.archive-switch {display:inline-flex;position:relative;align-items:center;gap:9px;min-height:44px;width:fit-content;cursor:pointer;color:var(--text);font-size:14px}
+.archive-switch input {position:absolute;width:100%;height:100%;margin:0;inset:0;opacity:0;cursor:pointer}
+.switch-track {box-sizing:border-box;display:flex;align-items:center;width:34px;height:20px;padding:2px;border:1px solid #838c98;border-radius:20px;background:#fff;pointer-events:none}
+.switch-track::after {content:"";width:14px;height:14px;border-radius:50%;background:#687383}
+.archive-switch input:checked + .switch-track {border-color:var(--dark);background:var(--dark)}
+.archive-switch input:checked + .switch-track::after {background:#fff;transform:translateX(14px)}
+.archive-switch input:focus-visible + .switch-track {outline:2px solid var(--dark);outline-offset:3px}
+@media (forced-colors:active) {
+ .archive-switch input:checked + .switch-track {background:Highlight;border-color:Highlight;forced-color-adjust:none}
+ .switch-track::after {background:ButtonText}
+ .archive-switch input:checked + .switch-track::after {background:HighlightText}
+}
+.comparison-table {width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.comparison-table th,.comparison-table td {border:0;border-bottom:1px solid var(--line);padding:12px 0;vertical-align:middle}
+.comparison-table thead th {font-size:14px;font-weight:400;color:var(--muted);padding-block:3px 8px}
+.comparison-table tr>*:first-child {width:20%;text-align:left}
+.comparison-table tr>*:nth-child(2) {width:29%;text-align:right;padding-right:3%}
+.comparison-table tr>*:nth-child(3) {width:27%;padding-inline:1% 3%;text-align:left}
+.comparison-table tr>*:last-child {width:24%;text-align:left;padding-left:2%}
+.hr-market-row th {font-size:17px;font-weight:500}
+.hr-market-row a {width:fit-content}
+.hr-market-row small {display:block;font-size:14px;line-height:1.45;font-weight:400;color:var(--sub);margin-top:3px}
+.mobile-pay-unit,.comparison-table caption {display:none}
+.hr-market-pay>a {font-size:20px;line-height:1.4;font-weight:600;color:var(--dark);text-decoration-color:#c7cfd8}
+.hr-market-pay .text-action {display:block;margin-left:auto;padding:3px 0;border:0;background:transparent;color:var(--dark);font:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.no-comparison {color:var(--muted);font-weight:400;font-size:14px}
+.market-link {font-size:15px}
+.market-link span {text-decoration:none;margin-left:3px}
+.report-details.hr-detail>summary {font-size:18px;font-weight:500;padding:13px 0;line-height:1.4}
+.report-details .detail-body {max-width:900px}
+.detail-body h3:not(:first-child) {margin-top:16px}
+.card-format {font-size:14px;margin:7px 0 13px}
+.card-paybar {margin:8px 0}
+.card-paybar .pay-tools-label {display:none}
+.drawer .original-terms {margin:10px 0 4px;color:var(--sub);font-size:14px}
+.original-terms>span {display:block;font-weight:500;color:var(--text);margin-bottom:2px}
+.drawer .source-amount {margin-bottom:0}
+.drawer .source-amount strong {font-variant-numeric:tabular-nums}
+.amount-origin {display:block;font-size:14px;color:var(--sub);margin-bottom:3px}
+.selection-note {margin:0 0 12px;color:var(--sub);font-size:14px}
+.jobs-section {margin-top:19px}
+.jobs-section #job-sample {min-width:0}
+.jobs-section .filterbar .search-wrap {max-width:none;flex:1}
+.jobs-table .job-pay strong {font-size:16px}
+.jobs-table thead th:last-child {white-space:normal}
+.jobs-table .job-pay .no-comparison {white-space:normal}
+#main .update-page .update-collection {border-block:1px solid var(--line);padding:18px 0;margin-top:8px}
+.update-collection [data-collection-progress] {margin:10px 0 0;font-size:15px;max-width:850px}
+.update-metrics {padding-bottom:0;border:none}
+.update-reports,.update-page .update-section {padding-block:20px}
+.update-page .update-section {border-top:1px solid var(--line)}
+.report-state .draft-label {color:#705523}
+.report-state .published-label {color:var(--dark)}
+@media(max-width:720px) {
+ main {padding-top:20px}
+ .heading {margin-bottom:13px}
+ .heading:has(.download-menu) {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 8px}
+ .heading:has(.download-menu)>div {display:contents}
+ .heading:has(.download-menu) h1 {grid-column:1;font-size:clamp(28px,6.9vw,32px)}
+ .heading:has(.download-menu) p {grid-column:1/-1;margin:0}
+ .heading .download-menu {grid-area:1/2}
+ .download-menu>summary {min-height:38px;padding-inline:10px}
+ .paybar {gap:7px}
+ .pay-tools {gap:8px}
+ .pay-tools-label {font-size:13px}
+ .pay-selects select {min-height:38px;padding-inline:4px;font-size:14px}
+ .fx-date {font-size:12px}
+ .hr-offer {grid-template-columns:minmax(0,1fr);padding:16px 0 17px;margin:12px 0 19px;gap:12px}
+ .offer-number {font-size:clamp(29px,7vw,35px);line-height:1.2}
+ .offer-caption,.offer-context {font-size:14px}
+ .market-heading {display:block;margin-bottom:3px}
+ .market-heading h2 {font-size:22px}
+ .comparison-table,.comparison-table tbody {display:block}
+ .comparison-table thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .comparison-table .hr-market-row {display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:3px 8px;border-block-end:1px solid var(--line);padding:12px 0}
+ .comparison-table tbody tr:first-child {border-block-start:1px solid var(--line)}
+ .comparison-table caption {display:block;text-align:left;color:var(--sub);font-size:13px;margin:0 0 7px}
+ .comparison-table tbody .hr-market-row>:nth-child(n) {width:auto;padding:0;border:0;min-width:0}
+ .hr-market-pay {grid-area:1/2;text-align:right}
+ .comparison-table .hr-market-plot {grid-column:1/-1;grid-row:2}
+ .package-number {font-size:24px}
+ .market-foot {margin:9px 0 18px;font-size:13px}
+ .market-foot .plot-key {gap:6px 12px}
+ .offer-bonus .offer-context,.bonus-source {font-size:13px}
+ .comparison-table .hr-market-evidence {grid-column:1/-1;grid-row:3;text-align:left;display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
+ .hr-market-evidence small,.hr-market-pay small {font-size:13px}
+ .hr-market-evidence small {margin-top:0}
+ .hr-market-pay>a {font-size:17px}
+ .hr-market-row th {font-size:16px}
+ .hr-market-evidence .market-link {font-size:14px}
+ .jobs-section .filterbar {grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .jobs-section .filterbar .search-wrap {grid-column:1/-1}
+ .jobs-section .filterbar #extra-toggle {grid-column:1/-1;justify-self:start;min-height:36px}
+ .jobs-table .job-pay {text-align:right}
+ .mobile-pay-unit {display:inline;color:var(--sub);font-size:13px;white-space:nowrap;font-weight:400}
+}
+@media(max-width:390px) {
+ .heading .download-menu>summary {font-size:13px;padding-inline:8px}
+ .download-menu>summary .ic {display:none}
+ .pay-tools {flex-wrap:wrap}
+ .pay-tools-label {display:none}
+}

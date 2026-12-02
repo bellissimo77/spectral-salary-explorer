@@ -1,0 +1,19 @@
+{
+  "uk-miller-market-data": {
+    "alternates": ["https://www.millermaxwell.co.uk/JobDetails.aspx?JobID=2914&Page=1&Order=1&PageSize=8"],
+    "note": "Та же штатная страница рекрутера с параметрами списка; сверяется MM-00002914."
+  },
+  "uk-huxley-exchange": {
+    "alternates": ["https://www.huxley.com/en-gb/job/c-exchange-developer/4081206/apply/"],
+    "note": "Форма нанимателя привязана к 4081206. Сама по себе не доказывает зарплату."
+  },
+  "uk-oliver-hedge": {
+    "alternates": ["https://www.linkedin.com/jobs/view/4478982795", "https://www.qarera.com/job/2635264"],
+    "note": "Первый адрес содержит исходный ID публикации рекрутера. Qarera направляет отклик на тот же ID; вторичная карточка не определяет актуальность."
+  },
+  "westren-senior-cpp-developer": {
+    "alternates": [],
+    "references": ["https://www.westrencapital.com/careers","https://www.westrencapital.com/sitemap.xml"],
+    "note": "Работодатель перечисляет роль в каталоге и карте сайта. Оплату и активную форму подтверждаем в отрисованном оригинале, а не по присутствию URL в каталоге."
+  }
+}

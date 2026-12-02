@@ -1,0 +1,51 @@
+.jobs-section .filterbar {margin:0 0 8px;gap:12px}
+.jobs-section .search-wrap {max-width:455px}
+.jobs-section select {color:var(--text);font-family:inherit;font-weight:400}
+.jobs-section #extra-toggle {white-space:nowrap}
+.jobs-section .extra-filters {padding:8px 0 12px}
+.jobs-result {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.jobs-result .tablestat {margin:0}
+.jobs-result .clear-filters {flex:none;font-size:14px;padding:7px 0}
+.jobs-table .job-pay strong {font-variant-numeric:tabular-nums}
+.jobs-table tr:focus-within {background:var(--pale)}
+.jobs-table .cardlink {text-decoration:none}
+.jobs-table .cardlink:hover,.jobs-table .cardlink:focus-visible {text-decoration:underline}
+.jobs-table .job-company,.jobs-table .job-pay small {color:var(--sub)}
+.jobs-table .job-pay strong:only-child {font-weight:400;color:var(--sub)}
+.drawer {scrollbar-gutter:stable}
+.drawer .drawerhead {position:sticky;top:0;z-index:1;min-height:44px;background:white}
+.drawer .iconbtn,.drawer .copy-card {display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0}
+.drawer .iconbtn {border-color:transparent}
+.drawer .iconbtn:hover,.drawer .copy-card:hover {background:var(--pale)}
+.drawer .source-actions {display:flex;align-items:center;gap:7px}
+.drawer .source-actions>a {display:inline-flex;align-items:center;min-height:42px;padding:8px 16px;border-radius:6px;color:white;background:var(--dark);font-weight:500;text-decoration:none}
+.drawer .copy-card {color:var(--dark)}
+.drawer .copy-card .ic {width:18px;height:18px}
+.drawer .source-amount small {display:block;margin-top:3px;color:var(--sub)}
+.drawer .no-amount strong {font-size:20px;font-weight:400;color:var(--sub)}
+.drawer .drawer-section p {line-height:1.55}
+.card-evidence {margin-top:24px;padding-top:12px;border-top:1px solid var(--line)}
+.card-evidence>summary {color:var(--dark);font-weight:500}
+.card-evidence p,.card-evidence ul {margin:10px 0}
+.card-evidence .source-list {padding-left:1.25em;overflow-wrap:anywhere}
+.card-evidence .source-list li {margin:8px 0}
+.drawer .card-foot {margin-top:12px;padding:0;border:0}
+
+@media(max-width:720px) {
+ .jobs-section .filterbar {grid-template-columns:minmax(0,1fr) auto auto;gap:7px}
+ .jobs-section .filterbar .search-wrap {max-width:none}
+ .jobs-section .filterbar #extra-toggle {grid-column:auto;justify-self:stretch}
+ .jobs-section .filterbar select,.jobs-section .calc-toggle,.jobs-section #extra-toggle {font-size:14px;min-width:0}
+ .jobs-section .filterbar select {width:100%;padding-inline:7px}
+ .jobs-section .calc-toggle {padding:0 3px;gap:5px}
+ .jobs-section #extra-toggle {padding-inline:8px;gap:5px}
+ .jobs-section .extra-filters {padding-top:2px}
+ .jobs-result {flex-wrap:wrap;gap:0 12px;padding:5px 0}
+ .jobs-section .jobs-table tr {grid-template-columns:minmax(0,37fr) minmax(0,63fr);padding-block:14px}
+ .jobs-table .job-pay {align-self:end}
+ .drawer {scrollbar-gutter:auto}
+}
+@media(max-width:360px) {
+ .jobs-section .filterbar {grid-template-columns:1fr auto}
+ .jobs-section .filterbar #extra-toggle {grid-column:1/-1;justify-self:start}
+}

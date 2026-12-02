@@ -1,0 +1,158 @@
+{
+  "test": true,
+  "month": "2027-01",
+  "clock": "2027-01-01T09:00:00+03:00",
+  "recorded_discovery": "2026-12-01T18:02:14.602658+00:00",
+  "recorded_direct": "2026-12-01T18:02:14.602658+00:00",
+  "responses": "Сохранённые ответы реального HTTP и headless Chrome. На январскую дату курсов ответа нет.",
+  "fx_date": "2026-12-01",
+  "report": {
+    "discovery_at": "2027-01-01T06:00:00.000000+00:00",
+    "cutoff": "2027-01-01T06:00:00.000000+00:00",
+    "policy": "direct-v1",
+    "parent": 4,
+    "markets": {
+      "UK": {
+        "since_snapshot": 13,
+        "since_snapshot_priced": 7,
+        "exclusions": [],
+        "configured": 12,
+        "responded": 12,
+        "new": 0,
+        "priced": 0,
+        "previous": [
+          {
+            "id": "uk-miller-market-data",
+            "company": "Miller Maxwell",
+            "outcome": "unchanged",
+            "reason": "Совпали номер заявки, локация, действующая форма и опубликованный годовой оклад.",
+            "attempted": "2027-01-01T06:00:00.000000+00:00"
+          },
+          {
+            "id": "uk-huxley-exchange",
+            "company": "Huxley",
+            "outcome": "unchanged",
+            "reason": "Проверены кнопка отклика, локация и годовой baseSalary. Видимые границы совпадают с JobPosting.",
+            "attempted": "2027-01-01T06:00:00.000000+00:00"
+          },
+          {
+            "id": "uk-oliver-hedge",
+            "company": "Oliver Bernard",
+            "outcome": "closed",
+            "reason": "Публикация закрыта либо истёк указанный издателем срок отклика.",
+            "attempted": "2027-01-01T06:00:00.000000+00:00"
+          },
+          {
+            "id": "westren-senior-cpp-developer",
+            "company": "Westren Capital",
+            "outcome": "unchanged",
+            "reason": "Проверены кнопка отклика, локация и годовой baseSalary. Видимые границы совпадают с JobPosting.",
+            "attempted": "2027-01-01T06:00:00.000000+00:00"
+          }
+        ],
+        "outcomes": {
+          "unchanged": 3,
+          "closed": 1
+        },
+        "included": 3,
+        "fresh": 3
+      },
+      "CH": {
+        "since_snapshot": 5,
+        "since_snapshot_priced": 1,
+        "exclusions": [],
+        "configured": 13,
+        "responded": 13,
+        "new": 0,
+        "priced": 0,
+        "previous": [
+          {
+            "id": "ch-rockstar-trading",
+            "company": "Rockstar Recruiting AG",
+            "outcome": "unchanged",
+            "reason": "ID вакансии, роль и город совпадают; площадка принимает отклики. Обе границы в описании страницы совпали с исходными полями годового gross.",
+            "attempted": "2027-01-01T06:00:00.000000+00:00"
+          }
+        ],
+        "outcomes": {
+          "unchanged": 1
+        },
+        "included": 1,
+        "fresh": 1
+      },
+      "RU": {
+        "since_snapshot": 12,
+        "since_snapshot_priced": 4,
+        "exclusions": [
+          {
+            "id": "ru-getmatch-33614",
+            "company": "getmatch agency",
+            "outcome": "closed",
+            "reason": "Getmatch пометил вакансию как архивную и указал, что компания больше не ищет сотрудника.",
+            "attempted": "2027-01-01T06:00:00.000000+00:00"
+          }
+        ],
+        "configured": 15,
+        "responded": 15,
+        "new": 0,
+        "priced": 0,
+        "previous": [
+          {
+            "id": "ru-getmatch-33614",
+            "company": "getmatch agency",
+            "outcome": "closed",
+            "reason": "Getmatch пометил вакансию как архивную и указал, что компания больше не ищет сотрудника.",
+            "attempted": "2027-01-01T06:00:00.000000+00:00"
+          }
+        ],
+        "outcomes": {
+          "closed": 1
+        },
+        "included": 0,
+        "fresh": 0
+      }
+    },
+    "source_scope": "regional",
+    "source_totals": {
+      "attempted": 41,
+      "responded": 40
+    }
+  },
+  "intervals": {
+    "UK": [
+      160000.0,
+      180000.0
+    ],
+    "CH": [
+      140000.0,
+      180000.0
+    ],
+    "RU": [
+      null,
+      null
+    ]
+  },
+  "repeated_new": 0,
+  "cards_after_first_and_second": [
+    75,
+    75
+  ],
+  "retained": [
+    "uk-miller-market-data",
+    "uk-huxley-exchange",
+    "westren-senior-cpp-developer"
+  ],
+  "closed": [
+    "uk-oliver-hedge",
+    "ru-getmatch-33614"
+  ],
+  "controlled_outage": {
+    "card": "uk-miller-market-data",
+    "outcome": "unavailable",
+    "reason": "Первоисточник вернул HTTP 503"
+  },
+  "source_failures": [
+    "Банк России"
+  ],
+  "unchanged_published_snapshot": 4
+}
